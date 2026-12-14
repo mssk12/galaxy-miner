@@ -1,0 +1,42 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #e8ecff;
+  background: radial-gradient(ellipse at top, #1b2350 0%, #0a0d1f 60%, #05060f 100%);
+}
+.app { max-width: 520px; margin: 0 auto; padding: 24px 16px 40px; }
+header { text-align: center; }
+h1 { margin: 0 0 8px; font-size: 1.6rem; letter-spacing: .5px; }
+.money { font-size: 2.6rem; font-weight: 800; color: #ffd76a; font-variant-numeric: tabular-nums; }
+.rate { opacity: .8; margin-top: 4px; }
+.mine { text-align: center; margin: 24px 0; }
+.planet {
+  font-size: 110px; line-height: 1; width: 180px; height: 180px; border-radius: 50%;
+  border: 0; cursor: pointer; background: radial-gradient(circle at 35% 30%, #6e7cff, #2a2f7a 70%);
+  box-shadow: 0 0 40px #4b57ff88; transition: transform .06s; user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.planet:active { transform: scale(.94); }
+.hint { opacity: .85; }
+.float {
+  position: fixed; pointer-events: none; font-weight: 700; color: #ffd76a;
+  animation: rise .8s ease-out forwards;
+}
+@keyframes rise { to { transform: translateY(-60px); opacity: 0; } }
+.shop h2 { font-size: 1.1rem; margin: 0 0 10px; opacity: .9; }
+.upgrade {
+  display: flex; align-items: center; gap: 12px; padding: 12px 14px; margin-bottom: 10px;
+  background: #ffffff10; border: 1px solid #ffffff1c; border-radius: 12px;
+}
+.upgrade .info { flex: 1; }
+.upgrade h3 { margin: 0; font-size: 1rem; }
+.lvl { font-size: .8rem; font-weight: 600; color: #9aa6ff; margin-left: 4px; }
+.desc { margin: 4px 0 0; font-size: .85rem; opacity: .75; }
+.buy {
+  min-width: 110px; padding: 10px 12px; border-radius: 10px; border: 0; cursor: pointer;
+  font-weight: 700; font-size: .95rem; background: #ffd76a; color: #1a1a1a;
+}
+.buy:disabled { background: #ffffff22; color: #ffffff77; cursor: not-allowed; }
+footer { display: flex; justify-content: space-between; align-items: center; margin-top: 24px; font-size: .8rem; opacity: .7; }
+.reset { background: none; border: 1px solid #ffffff44; color: inherit; border-radius: 8px; padding: 6px 10px; cursor: pointer; }

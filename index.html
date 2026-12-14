@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galaxy Miner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header>
+    <h1>🚀 Galaxy Miner</h1>
+    <div class="money" id="money">$0</div>
+    <div class="rate" id="rate">+$1 / s</div>
+  </header>
+
+  <section class="mine">
+    <button id="mineBtn" class="planet" aria-label="Ťažiť">🪐</button>
+    <p class="hint">Klikni na planétu: <strong id="clickValue">+$1</strong> za klik</p>
+  </section>
+
+  <section class="shop">
+    <h2>Vylepšenia</h2>
+    <div class="upgrade" id="up-click">
+      <div class="info">
+        <h3>⛏️ Silnejší krompáč <span class="lvl"></span></h3>
+        <p class="desc"></p>
+      </div>
+      <button class="buy"></button>
+    </div>
+    <div class="upgrade" id="up-auto">
+      <div class="info">
+        <h3>🤖 Ťažobný robot <span class="lvl"></span></h3>
+        <p class="desc"></p>
+      </div>
+      <button class="buy"></button>
+    </div>
+    <div class="upgrade" id="up-speed">
+      <div class="info">
+        <h3>⚡ Turbo pre robotov <span class="lvl"></span></h3>
+        <p class="desc"></p>
+      </div>
+      <button class="buy"></button>
+    </div>
+  </section>
+
+  <footer>
+    <span id="stats"></span>
+    <button id="resetBtn" class="reset">Reset hry</button>
+  </footer>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
